@@ -20,8 +20,8 @@ export function Hero(): JSX.Element {
   return (
     <section className="relative overflow-hidden" style={{ height: "100svh" }}>
       <Image
-        src="/Hero1.jpeg"
-        alt="@21 Guest House luxury interior"
+        src="/21Outside.jpeg"
+        alt="@21 Guest House exterior"
         fill
         className="object-cover"
         priority
